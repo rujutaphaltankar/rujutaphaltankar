@@ -1,8 +1,6 @@
 ﻿<div align="center">
 
-# Rujuta Phaltankar
-
-**Full-Stack Developer · AI Builder · CSE Student**
+<img src="./assets/profile-banner.svg" alt="Rujuta Phaltankar - Full-Stack Developer and AI Builder" width="100%" />
  
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&color=00E7FF&center=true&vCenter=true&width=800&lines=I+build+full-stack+apps+with+AI+at+the+core;RAG+%C2%B7+LLM+APIs+%C2%B7+React+%C2%B7+Node+%C2%B7+FastAPI;Ideas+%E2%86%92+Prototypes+%E2%86%92+Shipped+products" alt="Typing animation" />
  
