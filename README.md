@@ -1,6 +1,8 @@
 ﻿<div align="center">
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=gradient&customColorList=12,20,24&text=Rujuta%20Phaltankar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%20Builder%20%C2%B7%20CS%26E%20Student&descAlignY=58" alt="Rujuta Phaltankar banner" />
+
+# Rujuta Phaltankar
+
+**Full-Stack Developer · AI Builder · CSE Student**
  
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&color=00E7FF&center=true&vCenter=true&width=800&lines=I+build+full-stack+apps+with+AI+at+the+core;RAG+%C2%B7+LLM+APIs+%C2%B7+React+%C2%B7+Node+%C2%B7+FastAPI;Ideas+%E2%86%92+Prototypes+%E2%86%92+Shipped+products" alt="Typing animation" />
  
