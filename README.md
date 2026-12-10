@@ -157,8 +157,15 @@ I am a third-year Computer Science & Engineering student who enjoys turning real
 
 <div align="center">
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rujutaphaltankar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rujutaphaltankar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://img.shields.io/github/followers/rujutaphaltankar?style=for-the-badge&logo=github&label=FOLLOWERS&color=0A66C2" alt="GitHub followers" />
+  &nbsp;
+  <img src="https://img.shields.io/github/stars/rujutaphaltankar?style=for-the-badge&logo=github&label=TOTAL%20STARS&color=EAB308" alt="GitHub stars" />
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=rujutaphaltankar&style=for-the-badge&color=00E7FF&label=PROFILE+VIEWS" alt="Profile views" />
+
+  <br>
+
+  <img width="95%" src="https://ghchart.rshah.org/00E7FF/rujutaphaltankar" alt="Rujuta's GitHub contribution calendar" />
 
   <br>
 
