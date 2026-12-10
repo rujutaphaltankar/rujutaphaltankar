@@ -1,212 +1,185 @@
-﻿<div align="center">
+<div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Rujuta Phaltankar - Full-Stack Developer and AI Builder" width="100%" />
- 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&color=00E7FF&center=true&vCenter=true&width=800&lines=I+build+full-stack+apps+with+AI+at+the+core;RAG+%C2%B7+LLM+APIs+%C2%B7+React+%C2%B7+Node+%C2%B7+FastAPI;Ideas+%E2%86%92+Prototypes+%E2%86%92+Shipped+products" alt="Typing animation" />
- 
-<br/>
- 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rujutaphaltankar)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rujuta-phaltankar/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rujuta.phaltankar@gmail.com)
- 
+  <img src="./assets/profile-banner.svg" alt="Rujuta Phaltankar - Full-Stack Developer and AI Builder" width="100%" />
+
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&color=00E7FF&center=true&vCenter=true&width=800&lines=I+build+full-stack+apps+with+AI+at+the+core;RAG+%C2%B7+LLM+APIs+%C2%B7+React+%C2%B7+Node+%C2%B7+FastAPI;Ideas+%E2%86%92+Prototypes+%E2%86%92+Shipped+products" alt="Typing animation" />
+
+  <br>
+
+  [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rujutaphaltankar)
+  [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rujuta-phaltankar/)
+  [![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rujuta.phaltankar@gmail.com)
+
 </div>
- 
----
- 
-## 👋 About Me
- 
-I'm a third-year **Computer Science & Engineering** student at **DES Pune University** (CGPA 8.6) who likes turning real problems into working products. I build **full-stack applications with AI woven into the core**: retrieval pipelines, LLM-powered workflows, and clean interfaces on top of solid backends.
- 
-- 🔭 Building AI-integrated products: RAG systems, LLM apps, developer tools
-- 🧱 Comfortable across the stack: React + TypeScript on the front, Node/Express and FastAPI on the back
-- ☁️ Active member of the **AWS Club** at my university · **AWS Prompt Engineering** certified
-- 🎯 Looking for **software engineering / web development internships**
-- 📍 Pune, India
- 
-> *"Don't just learn technology. Build something with it."*
- 
----
- 
-## 🚀 Featured Projects
- 
+
+<br>
+
+## About Me
+
+```text
+Computer Engineering Student  |  Full-Stack Developer  |  AI Builder
+DES Pune University           |  CGPA: 8.6              |  Pune, India
+```
+
+I am a third-year Computer Science & Engineering student who enjoys turning real problems into working products. I build full-stack applications with AI woven into the core: retrieval pipelines, LLM-powered workflows, and clean interfaces supported by robust backends.
+
 <table>
-<tr>
-<td width="50%" valign="top">
- 
-### 🗺️ [Wander](https://github.com/rujutaphaltankar/Wander)
-**AI-powered city travel planner.** Discover attractions and restaurants that fit your budget, then auto-generate a day-by-day itinerary.
- 
-- Full-stack app with JWT auth and Prisma ORM
-- Docker Compose setup, CI pipeline, detailed docs
-- AI itinerary generation via the Anthropic API
- 
-`React` `Vite` `TypeScript` `Node.js` `Express` `Prisma` `SQLite` `Docker`
- 
-</td>
-<td width="50%" valign="top">
- 
-### 🧠 [MindMate](https://github.com/rujutaphaltankar/MindMate)
-**Privacy-conscious mental wellness platform.** Mood tracking, private journaling, and a non-clinical AI companion.
- 
-- AI reflection and empathetic companion chat
-- Wellness recommendations, meditation and breathing tools
-- Designed with user privacy as a first principle
- 
-`React` `TypeScript` `Node.js` `AI APIs`
- 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
- 
-### ♿ [Samarth-AI](https://github.com/rujutaphaltankar/Samarth-AI)
-**RAG-based disability scheme finder for India.** Helps people discover government schemes they're eligible for, without wading through bureaucracy.
- 
-- Retrieval-augmented pipeline over scheme data
-- Vector search with Pinecone, fast inference via Groq
- 
-`React` `Node.js` `MongoDB` `Pinecone` `Groq`
- 
-</td>
-<td width="50%" valign="top">
- 
-### 🎙️ [Meet Live Summarizer](https://github.com/rujutaphaltankar/meet-live-summarizer)
-**Chrome extension for Google Meet.** Generates a real-time, running, bullet-pointed summary of your call directly on screen.
- 
-- Works live while the meeting is happening
-- Built on Chrome Extension APIs
- 
-`JavaScript` `Chrome Extension APIs`
- 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
- 
-### ♻️ [Waste Management System](https://github.com/riddheekulkarni/waste-management-system) *(team project)*
-**AI-based civic issue reporting.** Citizens photograph waste problems; a **YOLOv8** pipeline detects and localizes waste, a rule-based engine grades severity and routes the complaint to the right municipal department.
- 
-`Python` `YOLOv8` `Computer Vision`
- 
-</td>
-<td width="50%" valign="top">
- 
-### 🏨 [Hostel Management](https://github.com/rujutaphaltankar/hostel_management)
-**Hostel operations system.** Student records, room allocation, rent collection, and expense tracking in one place.
- 
-`Python` `SQL` `HTML`
- 
-</td>
-</tr>
+  <tr>
+    <td><b>AI &amp; RAG</b><br>Grounded document Q&amp;A, vector search, and LLM integrations</td>
+    <td><b>Full Stack</b><br>Responsive React interfaces and production-focused backends</td>
+    <td><b>Engineering</b><br>Docker, CI/CD, APIs, authentication, and clean documentation</td>
+  </tr>
 </table>
- 
-<!--
-MORE BUILDS: uncomment each block once the repo is public and the link is correct.
- 
+
+> "Don't just learn technology. Build something with it."
+
+---
+
+## Featured Projects
+
 <table>
-<tr>
-<td width="50%" valign="top">
- 
-### 🛠️ [DevPilot AI](https://github.com/rujutaphaltankar/DevPilot)
-**Developer productivity platform.**
-`FastAPI` `SQLAlchemy` `React 19` `TypeScript` `Tailwind` `Anthropic API`
- 
-</td>
-<td width="50%" valign="top">
- 
-### 📈 [FinSight](https://github.com/rujutaphaltankar/FinSight)
-**AI-powered equity research for Indian listed companies.**
-`React` `Vite` `LLM APIs`
- 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
- 
-### 🧭 [Career Forge](https://github.com/rujutaphaltankar/Career-Forge)
-**AI career intelligence and simulation platform.**
-`React` `Vite` `TypeScript` `FastAPI` `Firebase` `OpenAI/Gemini`
- 
-</td>
-<td width="50%" valign="top">
- 
-### 🛡️ [Vibe Guard + Checkpoint](https://github.com/rujutaphaltankar/vibe-guard)
-**VS Code extension for AI-generated code safety.** Catches hallucinated packages and leaked secrets, with git snapshots and rollback.
-`TypeScript` `VS Code API`
- 
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rujutaphaltankar/netaudit">NetAudit</a></h3>
+      <b>Network security compliance auditor</b>
+      <br><br>
+      Audits Cisco and Juniper configurations against security controls, detects configuration drift, and produces remediation guidance and PDF reports.
+      <br><br>
+      <code>Python</code> <code>FastAPI</code> <code>React</code> <code>PostgreSQL</code> <code>Docker</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rujutaphaltankar/DocuMind">DocuMind</a></h3>
+      <b>Retrieval-augmented document intelligence</b>
+      <br><br>
+      Upload documents and ask grounded questions with streaming answers and source-backed citations.
+      <br><br>
+      <code>Next.js</code> <code>OpenAI</code> <code>LangChain</code> <code>Pinecone</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rujutaphaltankar/MindMate">MindMate AI</a></h3>
+      <b>Privacy-conscious mental wellness platform</b>
+      <br><br>
+      Combines mood tracking, private journaling, empathetic AI reflection, wellness tools, and anonymous community features.
+      <br><br>
+      <code>React</code> <code>Flask</code> <code>Python</code> <code>MongoDB</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rujutaphaltankar/DevPilot-AI">DevPilot AI</a></h3>
+      <b>AI workspace for software engineers</b>
+      <br><br>
+      Plans projects, reviews code, diagnoses errors, and tracks developer activity through a full-stack AI platform.
+      <br><br>
+      <code>React</code> <code>FastAPI</code> <code>TypeScript</code> <code>Claude API</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rujutaphaltankar/Wander">Wander</a></h3>
+      <b>AI-powered city travel planner</b>
+      <br><br>
+      Discovers attractions and restaurants, fits recommendations to a budget, and generates day-by-day itineraries.
+      <br><br>
+      <code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>Prisma</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rujutaphaltankar/meet-live-summarizer">Meet Live Summarizer</a></h3>
+      <b>Real-time Chrome meeting companion</b>
+      <br><br>
+      Captures Google Meet captions and displays a continuously updated, bullet-point summary on screen.
+      <br><br>
+      <code>JavaScript</code> <code>Chrome APIs</code> <code>OpenRouter</code>
+    </td>
+  </tr>
 </table>
--->
- 
+
+<details>
+  <summary><b>Explore more repositories</b></summary>
+
+  - [CrimeGraph](https://github.com/rujutaphaltankar/CrimeGraph) - Interactive crime data dashboard for Station House Officers
+  - [FinSight](https://github.com/rujutaphaltankar/FinSight) - AI equity research for Indian listed companies
+  - [SpendWise-AI](https://github.com/rujutaphaltankar/SpendWise-AI) - Personal finance intelligence for students
+  - [Samarth-AI](https://github.com/rujutaphaltankar/Samarth-AI) - RAG-based disability scheme recommendation
+  - [Student Smart Planner](https://github.com/rujutaphaltankar/Student_Smart_Planner) - Subjects, tasks, exams, and study schedules
+  - [Hostel Management](https://github.com/rujutaphaltankar/hostel_management) - Student records, rooms, rent, and expenses
+  - [OperatingSystems](https://github.com/rujutaphaltankar/OperatingSystems) - CPU scheduling and process communication
+  - [Digital Image Processing](https://github.com/rujutaphaltankar/Digital_Image_Processing) - Jupyter notebooks for image processing concepts
+
+</details>
+
 ---
- 
-## ⚡ Tech Stack
- 
-| | |
-|---|---|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) |
-| **Data** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white) |
-| **AI / ML** | ![Anthropic](https://img.shields.io/badge/Anthropic_API-191919?style=flat-square&logo=anthropic&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white) ![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logoColor=black) `RAG` `Embeddings` `Vector Search` `Prompt Engineering` |
-| **Cloud & Tools** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
- 
----
- 
-## 🧰 What I Bring to a Project
- 
-- **End-to-end ownership**: from spec and schema design to UI, auth, deployment config, and documentation
-- **Practical AI integration**: RAG pipelines, LLM API orchestration, provider-agnostic abstraction layers
-- **Product thinking**: features built around a real user problem, not just a tech demo
-- **Engineering hygiene**: Docker, CI, environment handling, and READMEs that people can actually follow
- 
----
- 
-## 📊 GitHub Stats
- 
+
+## Technology
+
 <div align="center">
- 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rujutaphaltankar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rujutaphaltankar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
- 
-<img src="https://streak-stats.demolab.com?user=rujutaphaltankar&theme=tokyonight&hide_border=true" alt="GitHub streak" />
- 
+
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,cpp,html,css&perline=7" alt="Languages" />
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=react,vite,nextjs,nodejs,express,fastapi,flask,tailwind&perline=8" alt="Frameworks" />
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgresql,sqlite,prisma,supabase,docker,git,github,aws,linux,vscode&perline=11" alt="Data, cloud, and tools" />
+
 </div>
- 
+
+<table>
+  <tr>
+    <td><b>AI</b></td>
+    <td>OpenAI · Anthropic Claude · LangChain · RAG · Pinecone · Embeddings · Vector Search</td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>REST APIs · JWT Authentication · SQLAlchemy · Prisma · Express · FastAPI</td>
+  </tr>
+  <tr>
+    <td><b>Delivery</b></td>
+    <td>Docker · GitHub Actions · Vercel · Environment Configuration · Technical Documentation</td>
+  </tr>
+</table>
+
 ---
- 
-## 📚 Currently Learning & Building
- 
-| 🔭 Learning | 🎯 Goals |
-|---|---|
-| ☁️ AWS & Cloud Computing | 🚀 Ship production-ready AI applications |
-| 🧠 RAG & Vector Databases | 🏗️ Get stronger at system design |
-| 🏗️ System Design & Backend Architecture | 🧠 Sharpen DSA and problem solving |
-| 🐳 Docker, DevOps & CI/CD | 🌱 Contribute to open source |
- 
+
+## Current Focus
+
+| Building | Learning | Goal |
+|:---|:---|:---|
+| Production-minded AI products | System design and cloud architecture | Stronger software engineering foundations |
+| Reliable RAG workflows | Backend security and authentication | Production-ready internship work |
+| Maintainable full-stack applications | Docker and CI/CD | Meaningful engineering collaborations |
+
 ---
- 
-## 🏆 Highlights
- 
-- ☁️ **AWS Prompt Engineering** certification (2026)
-- 🏁 Hackathon participant, **Pragyantra 2026**
-- 🤝 Volunteer, **IEEE ETFI-2026**
-- 🧑‍💻 Member, **AWS Club**, DES Pune University
- 
----
- 
-## 📫 Let's Connect
- 
-I'm open to **internships, collaborations, and hackathon teams**. If one of my projects caught your eye, star the repo or reach out. I'd love to hear what you think.
- 
+
+## GitHub Activity
+
 <div align="center">
- 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rujuta-phaltankar/)
-[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rujuta.phaltankar@gmail.com)
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=12,20,24&section=footer" alt="footer" />
- 
+
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rujutaphaltankar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rujutaphaltankar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+  <br>
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rujutaphaltankar&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
 </div>
- 
+
+---
+
+## Connect
+
+<div align="center">
+
+  Open to **internship opportunities**, **project collaborations**, and **AI or full-stack engineering** work.
+
+  [![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rujuta-phaltankar/)
+  [![Email](https://img.shields.io/badge/SEND_AN_EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rujuta.phaltankar@gmail.com)
+  [![GitHub](https://img.shields.io/badge/FOLLOW_ON_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rujutaphaltankar)
+
+  <br>
+
+  <sub>Designing useful systems, one project at a time.</sub>
+
+</div>
